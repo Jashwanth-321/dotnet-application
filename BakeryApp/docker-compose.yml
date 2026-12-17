@@ -1,0 +1,36 @@
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: bakery
+      POSTGRES_USER: bakery
+      POSTGRES_PASSWORD: bakery_password
+    volumes:
+      - db-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U bakery -d bakery"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    # Private: not published to the host.
+
+  api-server:
+    build: ./src/Bakery.Api
+    environment:
+      DATABASE_URL: postgres://bakery:bakery_password@db:5432/bakery
+    depends_on:
+      db:
+        condition: service_healthy
+    # Private: reachable only from other services on the compose network (port 8080).
+
+  bakery-store:
+    build: ./src/Bakery.Web
+    environment:
+      API_URL: http://api-server:8080
+    depends_on:
+      - api-server
+    ports:
+      - "8081:8080"
+
+volumes:
+  db-data:

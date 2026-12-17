@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sunrise Bakery</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">🥖 Sunrise Bakery</div>
+    <div class="cart-badge" id="cart-count">🛒 0</div>
+  </header>
+
+  <main class="layout">
+    <section>
+      <div class="filters" id="filters"></div>
+      <div class="product-grid" id="products">
+        <p class="muted">Loading fresh bakes...</p>
+      </div>
+    </section>
+
+    <aside class="cart">
+      <h2>Your Order</h2>
+      <ul id="cart-items" class="cart-items"></ul>
+      <p class="total">Total: <strong id="cart-total">₹0</strong></p>
+
+      <form id="checkout-form">
+        <input id="customer-name" placeholder="Your name" required maxlength="100" />
+        <input id="customer-phone" placeholder="Phone number" maxlength="20" />
+        <button type="submit" class="primary" id="place-order">Place Order</button>
+      </form>
+      <p id="message" class="message" role="status"></p>
+    </aside>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

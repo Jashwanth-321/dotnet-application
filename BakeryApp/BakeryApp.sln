@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{B2CEDE8C-6A8B-4694-A353-164C715F7F9D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bakery.Api", "src\Bakery.Api\Bakery.Api.csproj", "{86DC0CFC-3767-4564-9226-F6A96D48BD90}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bakery.Web", "src\Bakery.Web\Bakery.Web.csproj", "{7932B4F4-522D-49E6-AB01-6B5E75037BB9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{86DC0CFC-3767-4564-9226-F6A96D48BD90}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{86DC0CFC-3767-4564-9226-F6A96D48BD90}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{86DC0CFC-3767-4564-9226-F6A96D48BD90}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{86DC0CFC-3767-4564-9226-F6A96D48BD90}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7932B4F4-522D-49E6-AB01-6B5E75037BB9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7932B4F4-522D-49E6-AB01-6B5E75037BB9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7932B4F4-522D-49E6-AB01-6B5E75037BB9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7932B4F4-522D-49E6-AB01-6B5E75037BB9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{86DC0CFC-3767-4564-9226-F6A96D48BD90} = {B2CEDE8C-6A8B-4694-A353-164C715F7F9D}
+		{7932B4F4-522D-49E6-AB01-6B5E75037BB9} = {B2CEDE8C-6A8B-4694-A353-164C715F7F9D}
+	EndGlobalSection
+EndGlobal
